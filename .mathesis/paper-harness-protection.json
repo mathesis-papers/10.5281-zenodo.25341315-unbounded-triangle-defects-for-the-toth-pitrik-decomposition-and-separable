@@ -1,0 +1,48 @@
+{
+  "app_actor": 5732095,
+  "bootstrap_sha256": "d6b416ad1ea36b82e20fead713214f5d8337e9a92bdcf6dd1ff09c629de70f51",
+  "branch": "main",
+  "repository": "mathesis-papers/10.5281-zenodo.25341315-unbounded-triangle-defects-for-the-toth-pitrik-decomposition-and-separable",
+  "ruleset": {
+    "bypass_actors": [
+      {
+        "actor_id": 5732095,
+        "actor_type": "Integration",
+        "bypass_mode": "always"
+      },
+      {
+        "actor_id": 5,
+        "actor_type": "RepositoryRole",
+        "bypass_mode": "always"
+      }
+    ],
+    "conditions": {
+      "ref_name": {
+        "exclude": [],
+        "include": [
+          "~DEFAULT_BRANCH"
+        ]
+      }
+    },
+    "enforcement": "active",
+    "name": "Mathesis paper proof",
+    "rules": [
+      {
+        "parameters": {
+          "do_not_enforce_on_create": false,
+          "required_status_checks": [
+            {
+              "context": "Mathesis paper proof",
+              "integration_id": 15368
+            }
+          ],
+          "strict_required_status_checks_policy": true
+        },
+        "type": "required_status_checks"
+      }
+    ],
+    "target": "branch"
+  },
+  "schema": "mathesis.paper-harness-protection.v1",
+  "state": "create_attempted"
+}
