@@ -5,13 +5,15 @@
 The general triangle question for the Tóth–Pitrik decomposition distance (arXiv:2506.14523v6, §III.C.3, Eq. (114) for Eq. (83)) has a negative answer: three rank-two states in dimension six have squared distances 1/2, 1/2, 3 for seven observables. The same values hold for the modified separable distance in Eq. (90). Weighted complete orthogonal observable bases give arbitrarily large triangle ratios for both distances. Miller’s metricity theorem covers the equally normalized basis case.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25341316](https://doi.org/10.5281/zenodo.25341316)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25341315](https://doi.org/10.5281/zenodo.25341315)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [toth-pitrik-2026-separable-decomposition-triangle](https://mathesis-omega-research.apps.chrono-ai.fun/papers/toth-pitrik-2026-separable-decomposition-triangle?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Unbounded triangle defects for the Tóth–Pitrik decomposition and separable distances. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/toth-pitrik-2026-separable-decomposition-triangle?version=2
+Haobo Ma, Wenlin Zhang (2026). Unbounded triangle defects for the Tóth–Pitrik decomposition and separable distances. Mathesis, version 2. https://doi.org/10.5281/zenodo.25341316
 
 ## Statement progress
 
