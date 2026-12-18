@@ -1,0 +1,157 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Unbounded triangle defects for the T\'oth--Pitrik decomposition and separable distances},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Quantum optimal transport, CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Unbounded triangle defects for the T\'oth--Pitrik decomposition and separable distances}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{17 December 2026}
+
+\newcommand{\decomp}{\widetilde D_{\mathrm{DPT,decomp}}}
+\newcommand{\sep}{\widetilde D_{\mathrm{DPT,sep}}}
+\newcommand{\rawsep}{D_{\mathrm{DPT,sep}}}
+\newcommand{\tr}{\operatorname{Tr}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\raggedright
+The general triangle question for the T\'oth--Pitrik decomposition distance (arXiv:2506.14523v6, \S III.C.3, Eq.~(114) for Eq.~(83)) has a negative answer: three rank-two states in dimension six have squared distances $1/2,1/2,3$ for a family of seven observables. The same values hold for their modified separable distance in Eq.~(90). Weighted complete orthogonal observable bases give arbitrarily large triangle ratios for both distances. Miller's metricity theorem covers the equally normalized basis case.
+\end{abstract}
+
+\section{The triangle question and the cost}
+We construct three mixed states that violate the triangle inequality for the T\'oth--Pitrik decomposition and modified separable distances. T\'oth and Pitrik prove the triangle inequality for $\decomp$ when the middle state is pure \cite[Theorem~10]{source}. Each ensemble of a pure state consists of that same state at every positive weight, so two ensemble pairings can be joined through it. For a mixed midpoint, optimal pairings on the two sides can use different ensembles of that state. Borsoni \cite[Proposition~8]{borsoniold} identifies a common optimal midpoint representation as a sufficient condition for the triangle inequality. Wirth's triangle theorem \cite[Corollary~3.8]{wirth} concerns the unrestricted coupling divergence. With one or two observables, the decomposition distance is the Euclidean expectation-value pseudodistance by the saturation statement following Eq.~(89) of \cite{source}. Miller \cite[Theorem~2.2 and Corollary~7.1]{miller} proves metricity for the separable Hilbert--Schmidt transport cost. Via Eqs.~(105) and (109) of \cite{source}, this establishes the triangle inequality for both T\'oth--Pitrik variants with the normalization in Eq.~(99), as observed in their subsequent work \cite[p.~1]{followup}.
+
+Let $H_1,\ldots,H_N$ be Hermitian matrices on $\mathbb C^d$, and put $P_u=uu^*$ for a unit vector $u$. Write $m(u)=(u^*H_nu)_{n=1}^N$ and $c(u,v)=\|m(u)-m(v)\|_2^2/2$. Then Eq.~(83) of \cite{source} reads
+\begin{equation}\label{eq:cost}
+\decomp(\rho,\sigma)^2=\min\left\{\sum_k p_k c(u_k,v_k):
+\sum_k p_k P_{u_k}=\rho,\ \sum_k p_kP_{v_k}=\sigma\right\},
+\end{equation}
+where the minimum ranges over finite ensembles of unit vectors with common probability weights $p_k$.
+To see the cost formula, a bipartite state with a pure marginal has zero expectation against the projection onto the complement of that marginal's support on the corresponding factor. Positivity forces the entire state to be supported on the range of the pure marginal's projection tensored with the other factor. With two pure marginals the only coupling in the unrestricted DPT cost is thus the product (with one factor transposed). Transposing both the observable and marginal preserves all their moments. Expanding the squared cost operator on the product gives
+\begin{equation}\label{eq:variance}
+c(u,v)+\tfrac12\bigl(V(u)+V(v)\bigr),\qquad
+V(u)=\sum_n\bigl(u^*H_n^2u-(u^*H_nu)^2\bigr).
+\end{equation}
+The two pure self-costs are $V(u)$ and $V(v)$, which cancel in Eq.~(12) of \cite{source}.
+
+The minimum in \eqref{eq:cost} equals the infimum over all finite ensembles. The convex hull of $(P_u,P_v,c(u,v))$ is compact in finite dimension by Carath\'eodory's theorem. Its slice at $(\rho,\sigma)$ is nonempty (pair spectral decompositions with product weights), and the last coordinate attains its minimum there. Every point of this hull represents a finite ensemble.
+
+\section{The six-dimensional example}
+
+\begin{theorem}\label{thm:main}
+There are seven Hermitian observables on $\mathbb C^6$ and three rank-two density matrices $\rho_A,\rho_B,\rho_C$ with
+\[
+\decomp(\rho_A,\rho_B)^2=\decomp(\rho_B,\rho_C)^2=\tfrac12,
+\qquad \decomp(\rho_A,\rho_C)^2=3.
+\]
+In particular, the triangle inequality with midpoint $\rho_B$ fails.
+\end{theorem}
+
+\begin{proof}
+Split $\mathbb C^6$ into three orthogonal two-dimensional blocks $A,B,C$, in that order, and let $\rho_U=\Pi_U/2$ for the projection $\Pi_U$ onto block $U$. In the fixed basis of each block use the Pauli matrices
+\[
+X=\begin{pmatrix}0&1\\1&0\end{pmatrix},\quad
+Y=\begin{pmatrix}0&-i\\i&0\end{pmatrix},\quad
+Z=\begin{pmatrix}1&0\\0&-1\end{pmatrix}.
+\]
+The first six observables are block-diagonal with blocks listed as triples:
+\[
+(X,X,0),\quad(Y,Z,0),\quad(Z,0,0),\quad
+(0,Y,X),\quad(0,0,Y),\quad(0,0,Z).
+\]
+The seventh is $L=0\Pi_A+\Pi_B+2\Pi_C$. For a unit vector in a single block, write $(x,y,z)$ for its Pauli expectations. If its two amplitudes are $a,b$, then $(x,y,z)=(2\Re(\bar a b),2\Im(\bar a b),|a|^2-|b|^2)$, so $x^2+y^2+z^2=1$. The seven expectations are
+\[
+\begin{array}{c|c}
+\text{block}&m\\\hline
+A&(x,y,z,0,0,0,0)\\
+B&(x,z,0,y,0,0,1)\\
+C&(0,0,0,x,y,z,2).
+\end{array}
+\]
+Any positive-weight vector $u_k$ in an ensemble of $\rho_U$ lies in $U$: indeed $0=\tr((I-\Pi_U)\rho_U)=\sum_kp_k\|(I-\Pi_U)u_k\|^2$. Thus for $A$ and $C$ the first six coordinates have disjoint supports and unit norms, and the seventh differs by $2$. Every allowed pair has cost $(1+1+4)/2=3$.
+
+For each adjacent pair of blocks the last coordinate alone costs $1/2$. This is attained on $A$--$B$ by pairing $X$ eigenvectors with the same eigenvalue, and on $B$--$C$ by pairing $Y$ eigenvectors in $B$ with $X$ eigenvectors of the same sign in $C$. Each plan gives the two signs equal weight, so its marginals are the required half-projections. Its first six expectations agree pairwise. Taking square roots gives $\sqrt{3}>2/\sqrt{2}$.
+\end{proof}
+
+\begin{corollary}\label{cor:sep}
+The same triple and observables also violate the triangle inequality for $\sep$ of Eq.~(90), with the same three distances.
+\end{corollary}
+\begin{proof}
+The separable optimization in Eq.~(23) of \cite{source} is over mixtures of pure product states with the two prescribed marginals, since we can refine each product by spectral decomposition. Its cost on $P_u\otimes P_v$ is \eqref{eq:variance}, by the same expansion without a transpose. In each block, exactly three Pauli matrices act, one for each axis, and $L$ is scalar. Hence $V(u)=3-(x^2+y^2+z^2)=2$ for every unit vector in the block. By the support argument,
+\[
+\rawsep(\rho_U,\rho_W)^2=\decomp(\rho_U,\rho_W)^2+2
+\quad(U,W\in\{A,B,C\}).
+\]
+For $U=W$, pairing any orthonormal basis with itself gives zero decomposition cost. Every self-cost on the left is $2$, so subtracting the mean self-cost as in Eq.~(90) gives the claim.
+\end{proof}
+
+\section{Complete observable bases with unequal norms}
+The six Pauli-block observables alone give squared short sides zero and squared long side one. Completing the family with a small Hilbert--Schmidt cost makes the expectation map injective on density matrices and retains a large triangle defect.
+
+\begin{theorem}\label{thm:weighted}
+For every $\varepsilon>0$ there is a full Hilbert--Schmidt orthogonal basis of traceless Hermitian observables on $\mathbb C^6$ for which both $D=\decomp$ and $D=\sep$ satisfy
+\[
+D(\rho_A,\rho_B)^2=D(\rho_B,\rho_C)^2=\varepsilon^2,
+\qquad D(\rho_A,\rho_C)^2=1+\varepsilon^2.
+\]
+Here the states are those of Theorem~\ref{thm:main}. The triangle ratio $D(\rho_A,\rho_C)/(D(\rho_A,\rho_B)+D(\rho_B,\rho_C))$ tends to infinity as $\varepsilon\downarrow 0$.
+\end{theorem}
+\begin{proof}
+Denote the six Pauli-block observables above by $K_1,\ldots,K_6$ and discard $L$. The $K_i$ are nonzero, traceless and pairwise orthogonal for the real inner product $\tr(HG)$ on Hermitian matrices. Extend $G_i=K_i/\sqrt{\tr(K_i^2)}$, $1\leq i\leq6$, to an orthonormal basis $G_1,\ldots,G_{35}$ of the traceless subspace. Define the 35 observables to be $\sqrt{\tr(K_i^2)+\varepsilon^2}\,G_i$ for $i\leq6$ and $\varepsilon G_i$ for $i>6$. Their squared pure-state cost equals the cost for the $K_i$ plus
+\[
+\frac{\varepsilon^2}{2}\sum_{j=1}^{35}\tr(G_j(P_u-P_v))^2
+=\frac{\varepsilon^2}{2}\tr((P_u-P_v)^2)
+=\varepsilon^2(1-|u^*v|^2).
+\]
+The equality uses Parseval on the traceless subspace. For distinct blocks $U,W$, all allowed pairs are orthogonal, so the extra cost is exactly $\varepsilon^2$. The same paired plans and lower bounds as in Theorem~\ref{thm:main}, with the $L$ coordinate removed, give the three displayed squared decomposition distances.
+
+For every pure $P_u$, one has $\sum_j\tr(G_jP_u)^2=1-1/6$. Also $\sum_j G_j^2=(35/6)I$: this sum is unchanged under a real orthogonal change of basis, hence under unitary conjugation, and its trace is 35. Thus the added variance is $5\varepsilon^2$ for every unit vector. On each block the total variance is $2+5\varepsilon^2$. Repeating the self-cost subtraction of Corollary~\ref{cor:sep} gives the same distances for $\sep$. The ratio is $\sqrt{1+\varepsilon^2}/(2\varepsilon)$.
+\end{proof}
+
+\begin{corollary}\label{cor:p}
+For every finite $p\geq1$ the one-step pure-state coupling distance of Beatty and Stilck Fran\c{c}a \cite[Definitions~8--9]{beatty} can have arbitrarily large triangle ratio, even for a ground metric induced by an injective linear expectation map on density matrices.
+\end{corollary}
+\begin{proof}
+Take the observable basis of Theorem~\ref{thm:weighted} and the ground metric $\sqrt{c(u,v)}$ on pure projectors. The basis spans the traceless subspace, so the expectation map separates all density matrices. Minimize the mean of $c(u,v)^{p/2}$ over common-weight plans and take the $p$th root. Every cross-block pair has ground distance at least $\varepsilon$ and the two adjacent plans attain this value on each atom. Every $A$--$C$ pair has distance $\sqrt{1+\varepsilon^2}$. These pointwise bounds apply to countable plans as well. Thus the three optimal rooted costs are independent of $p$ and have the same unbounded ratio.
+\end{proof}
+
+The unequal norms allow the measurement directions used by the short-side plans to dominate the remaining directions. Borsoni \cite[Theorem~3.5]{borsoni} gives a general criterion for failure of the triangle inequality for roofs of continuous metrics on non-simplex convex sets. Here the ground metric is an explicit weighted Euclidean metric of linear quantum expectations. In the equal-normalization case, Eqs.~(105), (109) and (123) of \cite{source} give
+\[
+\decomp^2=\sep^2=4D_{\mathrm{S,sep}}^2
+=2(1-F_{\mathrm{S,sep}})=2D_{\mathrm{BSF},2}^2,
+\]
+where all quantities are evaluated at the same pair of density matrices and $F_{\mathrm{S,sep}}$ is the separable SWAP fidelity of Eq.~(54). This also corrects the extra exponent on $F_{\mathrm{S,sep}}$ in Eq.~(135). Miller's theorem applies to this entire chain of equalities.
+
+\paragraph{Proof scope.}
+The \href{https://github.com/the-omega-institute/trureturing/blob/c57c4b07cf5d4f0c6c859cc0e52022696fcc5a01/D5/S3/Quantum/QuantumChannels/SeparableDecompositionTriangleRefutation.lean}{Lean declaration \texttt{result}} proves a counterexample to the universal triangle inequality for the square root of the finite-ensemble infimum, with an exact long-side cost and short-side upper bounds. The identification with Eq.~(83), matching lower bounds, and the extensions in Corollary~\ref{cor:sep}, Theorem~\ref{thm:weighted} and Corollary~\ref{cor:p} are written proofs.
+
+\begin{thebibliography}{9}
+\bibitem{source} G.~T\'oth and J.~Pitrik, \emph{Quantum Wasserstein distance and its relation to several types of fidelities}, arXiv:2506.14523v6 (2026). \url{https://arxiv.org/abs/2506.14523v6}.
+\bibitem{wirth} M.~Wirth, \emph{Triangle inequality for a quantum Wasserstein divergence}, arXiv:2511.20450v1 (2025). \url{https://arxiv.org/abs/2511.20450v1}.
+\bibitem{miller} T.~Miller, \emph{Metricity of separable quantum optimal transport with the Hilbert--Schmidt cost}, arXiv:2609.03769v1 (2026). \url{https://arxiv.org/abs/2609.03769v1}.
+\bibitem{followup} G.~T\'oth and J.~Pitrik, \emph{Relations between different definitions of the quantum Wasserstein distance}, arXiv:2605.03027v3 (2026). \url{https://arxiv.org/abs/2605.03027v3}.
+\bibitem{beatty} E.~Beatty and D.~Stilck Fran\c{c}a, \emph{Order $p$ quantum Wasserstein distances from couplings}, Ann. Henri Poincar\'e \textbf{27} (2026), 787--845. \url{https://doi.org/10.1007/s00023-025-01557-z}.
+\bibitem{borsoniold} T.~Borsoni, \emph{Folded optimal transport and its application to separable quantum optimal transport}, arXiv:2512.01722v1 (2025). \url{https://arxiv.org/abs/2512.01722v1}.
+\bibitem{borsoni} T.~Borsoni, \emph{Convex extensions and optimal transport}, arXiv:2512.01722v6 (2026). \url{https://arxiv.org/abs/2512.01722v6}.
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

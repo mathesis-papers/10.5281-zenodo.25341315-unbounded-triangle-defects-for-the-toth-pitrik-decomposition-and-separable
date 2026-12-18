@@ -1,0 +1,23 @@
+{
+  "id": "toth-pitrik-2026-separable-decomposition-triangle",
+  "revision": 2,
+  "problem_ids": [
+    "toth-pitrik-2026-separable-decomposition-triangle"
+  ],
+  "topic": "The mixed-midpoint triangle inequality for the modified pure-decomposition quantum Wasserstein distance",
+  "title": "Unbounded triangle defects for the Tóth–Pitrik decomposition and separable distances",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "The general triangle question for the Tóth–Pitrik decomposition distance (arXiv:2506.14523v6, §III.C.3, Eq. (114) for Eq. (83)) has a negative answer: three rank-two states in dimension six have squared distances 1/2, 1/2, 3 for seven observables. The same values hold for the modified separable distance in Eq. (90). Weighted complete orthogonal observable bases give arbitrarily large triangle ratios for both distances. Miller’s metricity theorem covers the equally normalized basis case.",
+  "summary": "The Lean declaration result proves failure of the universal triangle inequality for the finite-ensemble infimum. Written proofs establish the source cost identity, exact short-side lower bounds, Eq. (90) extension, weighted complete-basis squared sides ε², ε², 1+ε², and unbounded ratios for every finite p≥1 in one-step coupling transport.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/c57c4b07cf5d4f0c6c859cc0e52022696fcc5a01/D5/S3/Quantum/QuantumChannels/SeparableDecompositionTriangleRefutation.lean"
+}

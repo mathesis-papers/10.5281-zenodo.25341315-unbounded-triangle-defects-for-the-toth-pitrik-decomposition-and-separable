@@ -1,0 +1,14 @@
+{
+  "doi": null,
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25341315-unbounded-triangle-defects-for-the-toth-pitrik-decomposition-and-separable/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25341315-unbounded-triangle-defects-for-the-toth-pitrik-decomposition-and-separable/zh/"
+  },
+  "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25341315-unbounded-triangle-defects-for-the-toth-pitrik-decomposition-and-separable",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/10.5281-zenodo.25341315-unbounded-triangle-defects-for-the-toth-pitrik-decomposition-and-separable/",
+  "slides": [],
+  "version": 2,
+  "visualizations": [],
+  "work": "toth-pitrik-2026-separable-decomposition-triangle"
+}

@@ -1,0 +1,172 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:toth-pitrik-2026-separable-decomposition-triangle:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "c57c4b07cf5d4f0c6c859cc0e52022696fcc5a01",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c57c4b07cf5d4f0c6c859cc0e52022696fcc5a01/D5/S3/Quantum/QuantumChannels/SeparableDecompositionTriangleRefutation.lean"
+      },
+      "lineage": "collected:toth-pitrik-2026-separable-decomposition-triangle:s1",
+      "macros": {
+        "\\decomp": "\\widetilde D_{\\mathrm{DPT,decomp}}",
+        "\\rawsep": "D_{\\mathrm{DPT,sep}}",
+        "\\sep": "\\widetilde D_{\\mathrm{DPT,sep}}",
+        "\\tr": "\\operatorname{Tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "toth-pitrik-2026-separable-decomposition-triangle",
+      "scope": "in_scope",
+      "statement": "There are seven Hermitian observables on $\\mathbb C^6$ and three rank-two density matrices $\\rho_A,\\rho_B,\\rho_C$ with\n\\[\n\\decomp(\\rho_A,\\rho_B)^2=\\decomp(\\rho_B,\\rho_C)^2=\\tfrac12,\n\\qquad \\decomp(\\rho_A,\\rho_C)^2=3.\n\\]\nIn particular, the triangle inequality with midpoint $\\rho_B$ fails.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Unbounded triangle defects for the Tóth–Pitrik decomposition and separable distances",
+      "toolchain": null,
+      "version": 2,
+      "work": "toth-pitrik-2026-separable-decomposition-triangle"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:toth-pitrik-2026-separable-decomposition-triangle:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "c57c4b07cf5d4f0c6c859cc0e52022696fcc5a01",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c57c4b07cf5d4f0c6c859cc0e52022696fcc5a01/D5/S3/Quantum/QuantumChannels/SeparableDecompositionTriangleRefutation.lean"
+      },
+      "lineage": "collected:toth-pitrik-2026-separable-decomposition-triangle:s2",
+      "macros": {
+        "\\decomp": "\\widetilde D_{\\mathrm{DPT,decomp}}",
+        "\\rawsep": "D_{\\mathrm{DPT,sep}}",
+        "\\sep": "\\widetilde D_{\\mathrm{DPT,sep}}",
+        "\\tr": "\\operatorname{Tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "toth-pitrik-2026-separable-decomposition-triangle",
+      "scope": "in_scope",
+      "statement": "The same triple and observables also violate the triangle inequality for $\\sep$ of Eq.~(90), with the same three distances.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Unbounded triangle defects for the Tóth–Pitrik decomposition and separable distances",
+      "toolchain": null,
+      "version": 2,
+      "work": "toth-pitrik-2026-separable-decomposition-triangle"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:toth-pitrik-2026-separable-decomposition-triangle:2:s3",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "c57c4b07cf5d4f0c6c859cc0e52022696fcc5a01",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c57c4b07cf5d4f0c6c859cc0e52022696fcc5a01/D5/S3/Quantum/QuantumChannels/SeparableDecompositionTriangleRefutation.lean"
+      },
+      "lineage": "collected:toth-pitrik-2026-separable-decomposition-triangle:s3",
+      "macros": {
+        "\\decomp": "\\widetilde D_{\\mathrm{DPT,decomp}}",
+        "\\rawsep": "D_{\\mathrm{DPT,sep}}",
+        "\\sep": "\\widetilde D_{\\mathrm{DPT,sep}}",
+        "\\tr": "\\operatorname{Tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "toth-pitrik-2026-separable-decomposition-triangle",
+      "scope": "in_scope",
+      "statement": "For every $\\varepsilon>0$ there is a full Hilbert--Schmidt orthogonal basis of traceless Hermitian observables on $\\mathbb C^6$ for which both $D=\\decomp$ and $D=\\sep$ satisfy\n\\[\nD(\\rho_A,\\rho_B)^2=D(\\rho_B,\\rho_C)^2=\\varepsilon^2,\n\\qquad D(\\rho_A,\\rho_C)^2=1+\\varepsilon^2.\n\\]\nHere the states are those of Theorem~\\ref{thm:main}. The triangle ratio $D(\\rho_A,\\rho_C)/(D(\\rho_A,\\rho_B)+D(\\rho_B,\\rho_C))$ tends to infinity as $\\varepsilon\\downarrow 0$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Unbounded triangle defects for the Tóth–Pitrik decomposition and separable distances",
+      "toolchain": null,
+      "version": 2,
+      "work": "toth-pitrik-2026-separable-decomposition-triangle"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:toth-pitrik-2026-separable-decomposition-triangle:2:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "c57c4b07cf5d4f0c6c859cc0e52022696fcc5a01",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c57c4b07cf5d4f0c6c859cc0e52022696fcc5a01/D5/S3/Quantum/QuantumChannels/SeparableDecompositionTriangleRefutation.lean"
+      },
+      "lineage": "collected:toth-pitrik-2026-separable-decomposition-triangle:s4",
+      "macros": {
+        "\\decomp": "\\widetilde D_{\\mathrm{DPT,decomp}}",
+        "\\rawsep": "D_{\\mathrm{DPT,sep}}",
+        "\\sep": "\\widetilde D_{\\mathrm{DPT,sep}}",
+        "\\tr": "\\operatorname{Tr}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "toth-pitrik-2026-separable-decomposition-triangle",
+      "scope": "in_scope",
+      "statement": "For every finite $p\\geq1$ the one-step pure-state coupling distance of Beatty and Stilck Fran\\c{c}a \\cite[Definitions~8--9]{beatty} can have arbitrarily large triangle ratio, even for a ground metric induced by an injective linear expectation map on density matrices.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Unbounded triangle defects for the Tóth–Pitrik decomposition and separable distances",
+      "toolchain": null,
+      "version": 2,
+      "work": "toth-pitrik-2026-separable-decomposition-triangle"
+    }
+  ]
+}

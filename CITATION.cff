@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Unbounded triangle defects for the Tóth–Pitrik decomposition and separable distances"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-17"
+version: "2"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/toth-pitrik-2026-separable-decomposition-triangle?version=2"
+license: "CC-BY-4.0"

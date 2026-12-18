@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 73277,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "9124b51e04f3fd2dfcada5825a93f2e4a05f7ef30d92867d1507d2290a2a53f9",
+      "sha256": "9124b51e04f3fd2dfcada5825a93f2e4a05f7ef30d92867d1507d2290a2a53f9"
+    },
+    "source": {
+      "bytes": 8351,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "9490d886693b0ae69af983992c2062b834fffefd6da943b47538578cc1a1076d",
+      "sha256": "9490d886693b0ae69af983992c2062b834fffefd6da943b47538578cc1a1076d"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "The general triangle question for the Tóth–Pitrik decomposition distance (arXiv:2506.14523v6, §III.C.3, Eq. (114) for Eq. (83)) has a negative answer: three rank-two states in dimension six have squared distances 1/2, 1/2, 3 for seven observables. The same values hold for the modified separable distance in Eq. (90). Weighted complete orthogonal observable bases give arbitrarily large triangle ratios for both distances. Miller’s metricity theorem covers the equally normalized basis case.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "c57c4b07cf5d4f0c6c859cc0e52022696fcc5a01",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/c57c4b07cf5d4f0c6c859cc0e52022696fcc5a01/D5/S3/Quantum/QuantumChannels/SeparableDecompositionTriangleRefutation.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 73277,
+      "sha256": "9124b51e04f3fd2dfcada5825a93f2e4a05f7ef30d92867d1507d2290a2a53f9",
+      "url": "/api/v1/collected-papers/toth-pitrik-2026-separable-decomposition-triangle/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-17T19:32:55.276249723Z",
+    "record": "toth-pitrik-2026-separable-decomposition-triangle",
+    "repository_name": "10.5281-zenodo.25341315-unbounded-triangle-defects-for-the-toth-pitrik-decomposition-and-separable",
+    "source": {
+      "bytes": 8351,
+      "sha256": "9490d886693b0ae69af983992c2062b834fffefd6da943b47538578cc1a1076d",
+      "url": "/api/v1/collected-papers/toth-pitrik-2026-separable-decomposition-triangle/files/source?version=2"
+    },
+    "title": "Unbounded triangle defects for the Tóth–Pitrik decomposition and separable distances",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-17T19:32:55.276249723Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "toth-pitrik-2026-separable-decomposition-triangle"
+  }
+}
